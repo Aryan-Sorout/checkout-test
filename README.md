@@ -1,5 +1,7 @@
 # Should the checkout variant launch?
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · Product analytics · Experimentation
+
 Hold the rollout. Purchase conversion increased 0.80 percentage points, but the refund increase could be as high as 0.41 points. The interval for kept purchases includes zero.
 
 ![Analysis results](report.png)
